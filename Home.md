@@ -1,0 +1,1 @@
+Welcome to the mouseinventory wiki!
