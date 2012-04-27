@@ -14,7 +14,7 @@ For the purposes of this document, I'll assume that you are using the following 
 
 Assumed setup:
 
-1. Ubuntu server 11.04
+1. Dedicated Ubuntu server 11.04 (you are running only the mouse database on this server)
 2. MySQL server 5.1
 3. Apache Tomcat 6
 4. Nginx as a reverse proxy
