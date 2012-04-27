@@ -26,12 +26,12 @@ Follow this guide if you will be hosting the mouse database on a dedicated linux
 
 NOTE: this guide assumes that you are already familiar with MySQL, Tomcat, and Maven.  If not, now is a good time to learn the basics!
 
-Start with a clean install of ubuntu 11.04 server$
-### Update and install basic packages
+Start with a clean install of ubuntu 11.04 server
+### Get the latest updates
     >sudo apt-get update
     >sudo apt-get dist-upgrade
 
-### Install required packages
+### Install required software
     >sudo apt-get install nginx tomcat6 tomcat6-admin mysql-server
     >sudo apt-get install git maven2 openjdk-6-jdk
 
