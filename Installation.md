@@ -41,6 +41,13 @@ Start with a clean install of ubuntu 11.04 server
 
 
 ### Configure MySQL
+
+Configure the  MySQL fulltext minimum word length.  Edit /etc/my.cnf and add 
+
+    ft_min_word_length=2
+
+under the [mysqld] section.
+
 Download the mysql JDBC connector, and copy it to the server.
 It can be downloaded from http://dev.mysql.com/downloads/connector/j/, 
 Copy it to the tomcat lib directory
