@@ -36,8 +36,8 @@ maven repository (~/.m2/).  The .classpath file that eclipse looks at expects al
 there.  If you make changes to pom.xml, you'll want to run the maven eclipse plugin to update the
 .classpath for eclipse:
 
-   cd mouseinventory
-   mvn eclipse:eclipse -Dwtpversion=1.5
+    cd mouseinventory
+    mvn eclipse:eclipse -Dwtpversion=1.5
 
 
 ### Download tomcat
