@@ -28,12 +28,16 @@ For details, see http://maven.apache.org/.
 
 To download the initial dependencies, run maven:
 
-	cd mouseinventory
+    cd mouseinventory
     mvn package
     
 This will download all of the dependencies specified in the pom.xml file, and put them in your local
 maven repository (~/.m2/).  The .classpath file that eclipse looks at expects all of the jars to be
-there.
+there.  If you make changes to pom.xml, you'll want to run the maven eclipse plugin to update the
+.classpath for eclipse:
+
+   cd mouseinventory
+   mvn eclipse:eclipse -Dwtpversion=1.5
 
 
 ### Download tomcat
