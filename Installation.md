@@ -134,3 +134,14 @@ If you don't, check the most recent log files in /var/log/tomcat6
 
 ### Completed!
 You may want to take additional steps, and set up database backup cron jobs
+
+
+### Useful aliases
+Configuring these aliases will make it easier for you to push out changes to your server.
+
+Configure your /etc/hosts file to point 'mousedev' to your development server, and 'mouselive' to your production server
+
+    alias updatedev="ssh mousedev \"cd ~/mouseinventory && git pull  && mvn package tomcat6:redeploy\""
+    alias updatelive="ssh mouselive \"cd ~/mouseinventory && git pull  && mvn package tomcat6:redeploy\""
+    alias gpu="gp && updatedev"
+    alias gpl="gp && updatelive"
