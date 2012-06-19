@@ -123,7 +123,7 @@ The google analytics account and domain suffix can be used if you have a google 
 
 ### Compile and install the server to tomcat
     >cd ~/mouseinventory/project
-    >mvn package cargo:deploy
+    >mvn package tomcat6:deploy
 
 
 ### Test - go to the server's URL - http://hostname/
