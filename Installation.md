@@ -123,15 +123,15 @@ The google analytics account and domain suffix can be used if you have a google 
 ### Configure maven to work with the tomcat manager
     >vim ~/.m2/settings.xml
 Add the following, substituting the username/account you've set up for the manager
-      <settings>
-        <servers>
-        <server>
-         <id>mouseinventory-tomcat</id>
-          <username>installer</username>
-          <password>password</password>
-         </server>
-        </servers>
-       </settings>
+>       <settings>
+>         <servers>
+>         <server>
+>          <id>mouseinventory-tomcat</id>
+>           <username>installer</username>
+>           <password>password</password>
+>          </server>
+>         </servers>
+>        </settings>
 
 ### Compile and install the server to tomcat
     >cd ~/mouseinventory/project
