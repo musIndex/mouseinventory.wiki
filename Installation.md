@@ -35,9 +35,10 @@ Start with a clean install of ubuntu 11.04 server
     >sudo apt-get install nginx tomcat6 tomcat6-admin mysql-server
     >sudo apt-get install git maven2 openjdk-6-jdk
     >sudo apt-get install ruby rubygems
+    >sudo apt-get install libmysql-ruby libmysqlclient-dev
 
 ### Install gems
-    >sudo gem install standalone_migrations
+    >sudo gem install standalone_migrations rake mysql2
 
 ### Copy files to the server
     >cd ~
