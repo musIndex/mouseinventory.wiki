@@ -34,6 +34,10 @@ Start with a clean install of ubuntu 11.04 server
 ### Install required software
     >sudo apt-get install nginx tomcat6 tomcat6-admin mysql-server
     >sudo apt-get install git maven2 openjdk-6-jdk
+    >sudo apt-get install ruby rubygems
+
+### Install gems
+    >sudo gem install standalone_migrations
 
 ### Copy files to the server
     >cd ~
@@ -42,9 +46,10 @@ Start with a clean install of ubuntu 11.04 server
 
 ### Configure MySQL
 
-Configure the  MySQL fulltext minimum word length.  Edit /etc/my.cnf and add 
+Configure the  MySQL full-text search minimum word length.  Edit /etc/my.cnf and add 
 
     ft_min_word_length=2
+    set ft_stopword_file=''
 
 under the [mysqld] section.
 
