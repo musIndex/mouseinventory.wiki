@@ -70,10 +70,10 @@ this password should match the password for the JDBC resource that you will spec
       GRANT SELECT,UPDATE,INSERT,DELETE ON mouse_inventory.* TO 'mouseuser'@'localhost' WITH GRANT OPTION;
       quit
 
-Create initial database and load the mouse database software
+Create initial database structure
 
-    >cd ~/mouseinventory/database
-    >mysql -u root mouse_inventory < blankdb.sql
+    >cd ~/mouseinventory
+    >/var/lib/gems/1.8/bin/rake db:migrate DB=production
 
 ### Configure nginx reverse proxy
 
