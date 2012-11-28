@@ -38,7 +38,7 @@ Start with a clean install of ubuntu 11.04 server
     >sudo apt-get install libmysql-ruby libmysqlclient-dev
 
 ### Install gems
-    >sudo gem install standalone_migrations rake mysql2
+    >sudo gem install standalone_migrations rake mysql2 activerecord-mysql2-adapter
 
 ### Copy files to the server
     >cd ~
