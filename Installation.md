@@ -42,7 +42,7 @@ Start with a clean install of ubuntu 11.04 server
 
 ### Copy files to the server
     >cd ~
-    >git clone git://github.com/mouseinventorydatabase/mouseinventory.git
+    >git clone git://github.com/musIndex/mouseinventory.git
 
 
 ### Configure MySQL
