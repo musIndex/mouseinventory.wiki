@@ -14,7 +14,7 @@ For the purposes of this document, I'll assume that you are using the following 
 
 Assumed setup:
 
-1. Dedicated Ubuntu server 11.04 (you are running only the mouse database on this server)
+1. Dedicated Ubuntu server 14.04 (you are running only the mouse database on this server)
 2. MySQL server 5.1
 3. Apache Tomcat 6
 4. Nginx as a reverse proxy
@@ -26,19 +26,16 @@ Follow this guide if you will be hosting the mouse database on a dedicated linux
 
 NOTE: this guide assumes that you are already familiar with MySQL, Tomcat, and Maven.  If not, now is a good time to learn the basics!
 
-Start with a clean install of ubuntu 11.04 server
+Start with a clean install of ubuntu 14.04 server
 ### Get the latest updates
     >sudo apt-get update
     >sudo apt-get dist-upgrade
 
 ### Install required software
-    >sudo apt-get install nginx tomcat6 tomcat6-admin mysql-server
-    >sudo apt-get install git maven2 openjdk-6-jdk
-    >sudo apt-get install ruby rubygems
-    >sudo apt-get install libmysql-ruby libmysqlclient-dev
+    sudo apt-get install nginx tomcat6 tomcat6-admin mysql-server git maven2 openjdk-6-jdk ruby ruby-dev make libmysqlclient-dev
 
 ### Install gems
-    >sudo gem install standalone_migrations rake mysql2 activerecord-mysql2-adapter
+    sudo gem install standalone_migrations rake mysql2 activerecord-mysql2-adapter
 
 ### Copy files to the server
     >cd ~
@@ -58,13 +55,13 @@ Download the mysql JDBC connector, and copy it to the server.
 It can be downloaded from http://dev.mysql.com/downloads/connector/j/, 
 Copy it to the tomcat lib directory
 
-    >sudo cp mysql-connector-java-5.0.8.jar /usr/share/tomcat6/lib/
+    sudo cp mysql-connector-java-5.0.8.jar /usr/share/tomcat6/lib/
 
 Create the database
 Replace 'password' with your password for mouseuser - the account used by the application
 this password should match the password for the JDBC resource that you will specify later in /var/lib/tomcat6/conf/context.xml
 
-    >mysql -u root -p
+    mysql -u root
       CREATE DATABASE mouse_inventory;
       CREATE USER 'mouseuser'@'localhost' IDENTIFIED BY 'password';
       GRANT SELECT,UPDATE,INSERT,DELETE ON mouse_inventory.* TO 'mouseuser'@'localhost' WITH GRANT OPTION;
@@ -72,8 +69,8 @@ this password should match the password for the JDBC resource that you will spec
 
 Create initial database structure
 
-    >cd ~/mouseinventory
-    >/var/lib/gems/1.8/bin/rake db:migrate DB=production
+    cd ~/mouseinventory
+    /var/lib/gems/1.9.1/gems/rake-10.3.2/bin/rake db:migrate DB=production
 
 ### Configure nginx reverse proxy
 
