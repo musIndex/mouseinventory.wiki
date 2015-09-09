@@ -138,6 +138,7 @@ Add the following, substituting the username/account you've set up for the manag
 
 ### Compile and install the server to tomcat
     >cd ~/mouseinventory/project
+    >export JAVA_HOME=/usr/lib/jvm/java-6-openjdk-amd64
     >mvn package tomcat6:deploy
 
 
