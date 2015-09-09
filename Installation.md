@@ -46,8 +46,8 @@ Start with a clean install of ubuntu 14.04 server
 
 Configure the  MySQL full-text search minimum word length.  Edit /etc/my.cnf and add 
 
-    ft_min_word_length=2
-    set ft_stopword_file=''
+    ft_min_word_len=2
+    ft_stopword_file=""
 
 under the [mysqld] section.
 
