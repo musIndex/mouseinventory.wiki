@@ -1,4 +1,15 @@
 Install `brew`
+
+brew cask install adoptopenjdk8 
+brew install tomcat
+
 brew cask install eclipse-jee
-brew install tomcat maven mysql git ruby ruby-dev make
-sudo gem install standalone_migrations rake mysql2 activerecord-mysql2-adapter
+
+brew install -y tomcat maven mysql git make brew install python-yq
+gem install standalone_migrations rake mysql2 activerecord-mysql2-adapter
+
+
+alias tomcat-dir="code --new-window `brew --prefix tomcat`/libexec"
+alias user-mvn="code --new-window ~/.m2/"
+
+echo 'ft_min_word_len=2\nft_stopword_file=""' >> /usr/local/etc/my.cnf
