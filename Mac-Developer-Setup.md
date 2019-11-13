@@ -1,5 +1,6 @@
 Install `brew`
 
+```
 brew cask install adoptopenjdk8 
 brew install tomcat
 
@@ -13,3 +14,5 @@ alias tomcat-dir="code --new-window `brew --prefix tomcat`/libexec"
 alias user-mvn="code --new-window ~/.m2/"
 
 echo 'ft_min_word_len=2\nft_stopword_file=""' >> /usr/local/etc/my.cnf
+
+```
