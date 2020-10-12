@@ -1,7 +1,7 @@
 Install `brew`
 
 ```
-brew cask install adoptopenjdk8 
+brew cask install adoptopenjdk/openjdk/adoptopenjdk8
 brew install tomcat
 
 brew cask install eclipse-jee
