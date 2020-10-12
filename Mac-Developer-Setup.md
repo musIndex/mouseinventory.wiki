@@ -6,7 +6,8 @@ brew install tomcat
 
 brew cask install eclipse-jee
 
-brew install -y tomcat maven mysql git make brew install python-yq
+brew install maven mysql git make 
+brew install python-yq
 gem install standalone_migrations rake mysql2 activerecord-mysql2-adapter
 
 
